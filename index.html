@@ -2,381 +2,646 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Método Afrodite — 16 Semanas</title>
-<meta name="description" content="Protocolo de 16 semanas para mulheres que querem desenvolver glúteos, definir o corpo e evoluir na academia. Ebook + Caderno de Treino + plano alimentar modelo.">
-<meta property="og:title" content="Método Afrodite — 16 Semanas">
-<meta property="og:description" content="Treinar mais não basta. Treine com estratégia.">
-<meta property="og:image" content="img/capa-ebook.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Método Afrodite — 16 semanas de treino estratégico para glúteos</title>
+<meta name="description" content="Protocolo de treinamento de 16 semanas, em 3 fases, para mulheres que querem desenvolver os glúteos com planejamento, progressão de cargas e consistência. R$ 47,90, pagamento único.">
+<link rel="canonical" href="https://afrodite16.netlify.app/">
+<meta name="theme-color" content="#140C0E">
+
 <meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://afrodite16.netlify.app/">
+<meta property="og:title" content="Método Afrodite — 16 semanas de treino estratégico">
+<meta property="og:description" content="Construa glúteos mais desenvolvidos com um protocolo de 16 semanas em 3 fases. Treinar mais não basta. Treine com estratégia.">
+<meta property="og:image" content="https://afrodite16.netlify.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 
-<!-- =========================================================
-     COLE AQUI O LINK DE PAGAMENTO DA KIWIFY (mantenha as aspas)
-     Todos os botões da página passam a levar para este link.
-     ========================================================= -->
-<script>
-  const LINK_DE_PAGAMENTO = "COLE_AQUI_O_LINK";
-</script>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 
+<link rel="preload" as="image" href="img/capa-ebook.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script>
+  /* =============================================================
+     CONFIGURAÇÕES DA PÁGINA
+     1) CHECKOUT_URL: link de pagamento da Kiwify (já configurado).
+     2) META_PIXEL_ID: cole aqui o ID do seu Pixel da Meta, entre aspas.
+        Enquanto estiver vazio, nenhum Pixel é carregado.
+        Esta página envia PageView e ViewContent. InitiateCheckout e
+        Purchase ficam com a Kiwify (configure o mesmo Pixel no produto
+        da Kiwify), para não haver eventos duplicados.
+     ============================================================= */
+  window.AFRODITE = {
+    CHECKOUT_URL: "https://pay.kiwify.com.br/ADIAKcR",
+    META_PIXEL_ID: ""
+  };
+</script>
+<script>
+  (function () {
+    var id = window.AFRODITE.META_PIXEL_ID;
+    if (!id) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', id);
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {content_name: 'Método Afrodite', content_type: 'product', value: 47.90, currency: 'BRL'});
+  })();
+</script>
+
 <style>
+  :root{
+    --ink:#140C0E; --ink-2:#1F1215; --wine:#4A1422; --bordo:#7D2238; --bordo-d:#661A2D;
+    --nude:#EBDDD3; --nude-2:#F6EEE8; --paper:#FBF7F3; --gold:#D6B271; --gold-d:#B8934F; --rose:#D9A3AB;
+    --text:#241619; --muted:#5E4A4E; --on-dark:#F6EEE8; --on-dark-2:#D9C6BF;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --r:18px; --max:1160px;
+  }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:#FAF7F4}
-  a{color:#1C1719}a:hover{color:#B4566F}
-  h1,h2,h3,p{margin:0}
-  img{max-width:100%}
-  .btn{transition:opacity .2s}.btn:hover{opacity:.88}
-  @media (max-width:600px){section{padding-top:72px!important;padding-bottom:72px!important}}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;overflow-x:hidden}
+  img{max-width:100%;height:auto;display:block}
+  h1,h2,h3,p,ul,ol,figure{margin:0}
+  ul{padding:0;list-style:none}
+  a{color:inherit}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+  .section{padding:84px 0}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bordo)}
+  .eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
+  .dark .eyebrow{color:var(--gold)}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,5.2vw,54px);line-height:1.06;letter-spacing:-.01em;margin-top:14px}
+  h2 em{font-style:italic;color:var(--bordo)}
+  .dark h2 em{color:var(--gold)}
+  .lead{font-size:18.5px;color:var(--muted);max-width:640px;margin-top:18px}
+  .dark{background:var(--ink);color:var(--on-dark)}
+  .dark .lead{color:var(--on-dark-2)}
+  .star{width:14px;height:14px;flex:none}
+
+  /* Botões */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 30px;border-radius:999px;font-family:var(--sans);font-weight:700;font-size:15.5px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;text-align:center;line-height:1.25;transition:transform .15s ease, background .2s ease}
+  .btn:active{transform:scale(.98)}
+  .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .btn-gold{background:var(--gold);color:#1A0E11}
+  .btn-gold:hover{background:#E2C185}
+  .btn-wine{background:var(--bordo);color:#fff}
+  .btn-wine:hover{background:var(--bordo-d)}
+  .btn svg{width:18px;height:18px;flex:none}
+  .cta-row{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:34px}
+  .cta-note{font-size:14px;color:var(--muted)}
+  .dark .cta-note{color:var(--on-dark-2)}
+  .center{text-align:center}
+  .center .cta-row{align-items:center}
+
+  /* Topo */
+  .top{position:absolute;inset:0 0 auto 0;z-index:5}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+  .brand{font-family:'Cinzel',serif;font-weight:600;font-size:15px;letter-spacing:.26em;color:var(--on-dark);text-decoration:none}
+  .top-link{font-size:13.5px;font-weight:600;color:var(--on-dark);text-decoration:none;border:1px solid rgba(214,178,113,.55);border-radius:999px;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center}
+  .top-link:hover{border-color:var(--gold);color:var(--gold)}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:radial-gradient(120% 80% at 85% 10%, #3A1019 0%, var(--ink) 58%);color:var(--on-dark);padding:104px 0 72px}
+  .hero::after{content:"AFRODITE";position:absolute;left:-2%;bottom:-.18em;font-family:'Cinzel',serif;font-weight:600;font-size:clamp(90px,19vw,260px);letter-spacing:.04em;color:#fff;opacity:.035;pointer-events:none;white-space:nowrap}
+  .hero-grid{display:grid;gap:44px;align-items:center;position:relative;z-index:1}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,7.4vw,74px);line-height:1.02;letter-spacing:-.015em;margin-top:18px}
+  .hero h1 em{font-style:italic;color:var(--gold)}
+  .hero .sub{font-size:19px;color:var(--on-dark);opacity:.92;margin-top:20px;max-width:560px}
+  .hero .comp{font-size:16px;color:var(--on-dark-2);margin-top:14px;max-width:540px}
+  .price-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;font-size:14.5px;color:var(--on-dark-2)}
+  .price-line strong{font-size:20px;color:var(--on-dark);font-weight:700}
+  .tagline{margin-top:30px;padding-top:20px;border-top:1px solid rgba(214,178,113,.25);font-family:var(--serif);font-style:italic;font-size:22px;color:var(--rose)}
+  .hero-visual{position:relative;max-width:420px;margin:0 auto;width:100%;aspect-ratio:1/1.12}
+  .hero-visual .pg{position:absolute;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+  .hero-visual .cover{width:56%;left:22%;top:0;z-index:3}
+  .hero-visual .p1{width:40%;left:0;top:14%;transform:rotate(-7deg);z-index:2;opacity:.92}
+  .hero-visual .p2{width:40%;right:0;top:14%;transform:rotate(7deg);z-index:2;opacity:.92}
+  .hero-visual .badge{position:absolute;z-index:4;left:50%;bottom:0;transform:translateX(-50%);background:rgba(20,12,14,.85);border:1px solid rgba(214,178,113,.5);backdrop-filter:blur(6px);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:600;letter-spacing:.06em;white-space:nowrap;color:var(--on-dark)}
+
+  /* Faixa de confiança */
+  .trust{background:var(--ink-2);color:var(--on-dark-2);border-top:1px solid rgba(214,178,113,.18)}
+  .trust ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;padding:26px 22px}
+  .trust li{display:flex;flex-direction:column;gap:2px;font-size:13.5px;line-height:1.4}
+  .trust b{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--on-dark);line-height:1.1}
+
+  /* Problema */
+  .problem{background:var(--nude-2)}
+  .pain{display:grid;gap:12px;margin-top:34px}
+  .pain li{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:18px 20px;font-size:16.5px;border:1px solid #EFE3DA}
+  .pain li svg{width:22px;height:22px;flex:none;margin-top:2px}
+  .closing{margin-top:30px;font-family:var(--serif);font-size:clamp(24px,3.4vw,32px);line-height:1.25;max-width:760px}
+  .closing em{color:var(--bordo)}
+
+  /* Método */
+  .phases{display:grid;gap:16px;margin-top:40px}
+  .phase{position:relative;background:#fff;border:1px solid #EEE2D8;border-radius:var(--r);padding:28px 24px 26px;display:flex;flex-direction:column;gap:10px}
+  .phase .wk{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--bordo)}
+  .phase h3{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.1}
+  .phase .goal{font-size:15.5px;font-weight:600;color:var(--text)}
+  .phase p{font-size:15.5px;color:var(--muted)}
+  .phase .num{position:absolute;right:20px;top:14px;font-family:var(--serif);font-size:64px;line-height:1;color:var(--nude)}
+  .phase.last{background:var(--wine);color:var(--on-dark);border-color:var(--wine)}
+  .phase.last .wk{color:var(--gold)} .phase.last .goal{color:var(--on-dark)} .phase.last p{color:var(--on-dark-2)} .phase.last .num{color:rgba(255,255,255,.1)}
+  .week{margin-top:30px;background:#fff;border:1px solid #EEE2D8;border-radius:var(--r);padding:22px 20px}
+  .week h3{font-size:15px;font-weight:700;letter-spacing:.04em;margin-bottom:14px}
+  .days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .day{background:var(--nude-2);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;line-height:1.35}
+  .day small{font-size:12.5px;color:var(--muted)} .day b{font-size:15px} .day span{font-size:13px;color:var(--muted)}
+  .day.rest{background:transparent;border:1px dashed #DCCBC0}
+  .rule{margin-top:16px;display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--muted)}
+  .rule b{color:var(--text)}
+
+  /* Produto por dentro */
+  .inside{background:var(--ink);color:var(--on-dark)}
+  .items{display:grid;gap:22px;margin-top:44px}
+  .item{background:var(--ink-2);border:1px solid rgba(214,178,113,.16);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+  .item-media{background:linear-gradient(160deg,#2A161B,#1A0E11);padding:26px 22px 0;display:flex;justify-content:center;align-items:flex-end;gap:12px;height:290px;overflow:hidden}
+  .item-media img{border-radius:8px 8px 0 0;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .item-media .m-page{width:40%;max-width:170px}
+  .item-media .m-sheet{width:92%;max-width:520px;max-height:264px;object-fit:cover;object-position:top;border-radius:8px 8px 0 0}
+  .item-body{padding:24px 22px 26px;display:flex;flex-direction:column;gap:8px}
+  .item-tag{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .item h3{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.1}
+  .item p{font-size:15.5px;color:var(--on-dark-2)}
+  .item .use{font-size:14.5px;color:var(--on-dark);border-top:1px solid rgba(214,178,113,.18);padding-top:12px;margin-top:6px}
+  .item .use b{color:var(--gold)}
+  .doc-icon{width:120px;height:150px;margin-bottom:26px;border-radius:10px;border:1px solid rgba(214,178,113,.45);background:#24151A;display:flex;flex-direction:column;gap:8px;padding:18px 14px}
+  .doc-icon i{display:block;height:6px;border-radius:3px;background:rgba(214,178,113,.35)}
+  .doc-icon i:nth-child(1){width:70%;background:var(--gold)}
+  .doc-icon i:nth-child(3){width:85%} .doc-icon i:nth-child(5){width:60%}
+  .img-note{font-size:12.5px;color:#A99590;margin-top:18px}
+
+  /* Resultados */
+  .results{background:var(--nude-2)}
+  .pairs{display:grid;gap:26px;margin-top:40px}
+  .pair figure{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .pair .ph{position:relative}
+  .pair img{width:100%;aspect-ratio:1/2;object-fit:cover}
+  .pair .ph:first-child img{border-radius:16px 0 0 16px}
+  .pair .ph:last-child img{border-radius:0 16px 16px 0}
+  .pair .lbl{position:absolute;left:10px;bottom:10px;font-size:12px;font-weight:700;letter-spacing:.06em;border-radius:999px;padding:4px 11px;background:rgba(255,255,255,.92);color:var(--text)}
+  .pair .ph:last-child .lbl{background:var(--bordo);color:#fff}
+  .pair figcaption{grid-column:1/-1;font-size:14.5px;color:var(--muted);margin-top:8px;line-height:1.45}
+  .pair figcaption b{color:var(--text)}
+  .disclaimer{margin-top:30px;font-size:13.5px;color:var(--muted);max-width:760px;border-left:2px solid var(--rose);padding-left:14px}
+
+  /* Autoridade */
+  .auth-grid{display:grid;gap:36px;align-items:center}
+  .auth-photo{position:relative;max-width:440px;margin:0 auto;width:100%}
+  .auth-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
+  .auth-photo::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--gold);border-radius:24px;z-index:-1}
+  .auth-text p{font-size:17.5px;color:var(--muted);margin-top:16px}
+  .auth-text p.first{font-family:var(--serif);font-size:26px;line-height:1.3;color:var(--text)}
+  .creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+  .cred{background:var(--nude-2);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;line-height:1.35}
+  .cred b{font-family:var(--serif);font-size:24px;font-weight:600}
+  .cred span{font-size:13.5px;color:var(--muted)}
+
+  /* Para quem é */
+  .forwho{background:var(--nude-2)}
+  .fw-grid{display:grid;gap:24px;margin-top:38px}
+  .fw-list li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid #E6D7CC;font-size:17px}
+  .fw-list li svg{width:22px;height:22px;flex:none;margin-top:3px}
+  .req{background:var(--wine);color:var(--on-dark);border-radius:var(--r);padding:26px 24px}
+  .req h3{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.15}
+  .req ul{margin-top:14px;display:grid;gap:12px}
+  .req li{font-size:15.5px;color:var(--on-dark-2);padding-left:22px;position:relative}
+  .req li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:1px;background:var(--gold)}
+  .req li b{color:var(--on-dark)}
+
+  /* FAQ */
+  .faq-list{margin-top:36px;border-top:1px solid #E6D7CC}
+  .faq-list details{border-bottom:1px solid #E6D7CC}
+  .faq-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 2px;min-height:44px;font-size:17px;font-weight:600}
+  .faq-list summary::-webkit-details-marker{display:none}
+  .faq-list summary::after{content:"+";font-family:var(--serif);font-size:30px;line-height:1;color:var(--bordo);flex:none;transition:transform .2s}
+  .faq-list details[open] summary::after{transform:rotate(45deg)}
+  .faq-list summary:focus-visible{outline:2px solid var(--bordo);outline-offset:2px}
+  .faq-list .ans{padding:0 2px 22px;font-size:16px;color:var(--muted);max-width:760px}
+
+  /* Oferta */
+  .offer{background:radial-gradient(110% 70% at 50% 0%, #4A1422 0%, var(--ink) 62%);color:var(--on-dark)}
+  .offer-card{margin:40px auto 0;max-width:560px;background:var(--paper);color:var(--text);border-radius:26px;padding:34px 24px 28px;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+  .offer-card::before{content:"";position:absolute;inset:8px;border:1px solid rgba(184,147,79,.45);border-radius:20px;pointer-events:none}
+  .offer-card .brandline{font-family:'Cinzel',serif;font-weight:600;font-size:14px;letter-spacing:.24em;text-align:center;color:var(--bordo)}
+  .offer-list{margin-top:20px}
+  .offer-list li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid #EEE4DD;font-size:16px;line-height:1.45}
+  .offer-list li svg{width:20px;height:20px;flex:none;margin-top:1px}
+  .offer-list li span small{display:block;font-size:13.5px;color:var(--muted)}
+  .price{margin-top:22px;text-align:center}
+  .price small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.2em;color:var(--muted)}
+  .price b{display:block;font-family:var(--serif);font-weight:600;font-size:64px;line-height:1.05;color:var(--text)}
+  .price span{display:block;font-size:14px;color:var(--muted)}
+  .offer-card .btn{width:100%;margin-top:22px}
+  .assure{margin-top:20px;display:grid;gap:10px}
+  .assure li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);line-height:1.45}
+  .assure li svg{width:16px;height:16px;flex:none;margin-top:2px}
+
+  /* Rodapé */
+  footer{background:#0D0809;color:#BFAEA9;font-size:14px;padding:44px 0 110px}
+  footer .f-brand{font-family:'Cinzel',serif;font-weight:600;letter-spacing:.24em;color:var(--on-dark);font-size:15px}
+  footer .f-grid{display:grid;gap:22px;margin-top:20px}
+  footer a{color:#E4D3CC}
+  footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+  footer nav a{min-height:44px;display:inline-flex;align-items:center}
+  footer .legal{font-size:12.5px;color:#9C8A85;line-height:1.6;border-top:1px solid #2A1C1F;padding-top:20px;margin-top:6px}
+
+  /* Barra fixa mobile */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(20,12,14,.96);border-top:1px solid rgba(214,178,113,.3);display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s ease}
+  .sticky.on{transform:none}
+  .sticky .sp{color:var(--on-dark);font-size:13px;line-height:1.25;flex:none}
+  .sticky .sp b{display:block;font-size:17px}
+  .sticky .btn{flex:1;min-height:50px;font-size:13.5px;padding:0 16px}
+
+  @media (min-width:720px){
+    .section{padding:110px 0}
+    .trust ul{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .pain{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .phases{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .days{grid-template-columns:repeat(6,minmax(0,1fr))}
+    .items{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .pairs{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .cta-row{flex-direction:row;align-items:center;gap:20px}
+    .center .cta-row{justify-content:center}
+    .offer-card{padding:44px 40px 34px}
+    .cta-row .btn{white-space:nowrap}
+  }
+  @media (min-width:980px){
+    .hero{padding:128px 0 96px}
+    .hero-grid{grid-template-columns:1.15fr .85fr}
+    .auth-grid{grid-template-columns:.9fr 1.1fr;gap:72px}
+    .fw-grid{grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+    .sticky{display:none}
+    footer{padding-bottom:44px}
+  }
+  @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div style="width: 100%; overflow-x: hidden; background: #FAF7F4; color: #1C1719; font-family: 'Inter', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
-  <svg aria-hidden="true" width="100%" height="14" style="display: block; opacity: 0.75"><defs><pattern id="gk1" width="28" height="14" patternUnits="userSpaceOnUse"><path d="M0 13 H28 M3 13 V1 H21 V9 H9 V5 H15" fill="none" stroke="#C9A44C" stroke-width="1.5"></path></pattern></defs><rect width="100%" height="14" fill="url(#gk1)"></rect></svg>
-  <!-- Nav -->
-  <header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-    <div style="font-family: 'Cinzel', serif; font-weight: 600; font-size: 16px; letter-spacing: 0.24em">MÉTODO AFRODITE</div>
-    <a href="#oferta" class="btn" data-checkout style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid #1C1719; border-radius: 999px; text-decoration: none; font-size: 14px; font-weight: 500">Comprar · R$ 47,90</a>
-  </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
 
-  <!-- Hero -->
-  <section style="position: relative; max-width: 1200px; margin: 0 auto; padding: 56px 32px 104px; display: flex; flex-wrap: wrap; gap: 72px; align-items: center">
-    <div aria-hidden="true" style="position: absolute; left: 0; bottom: -0.12em; font-family: 'Cinzel', serif; font-weight: 600; font-size: clamp(110px, 17vw, 230px); line-height: 1; letter-spacing: 0.04em; white-space: nowrap; color: #B4566F; opacity: 0.06; pointer-events: none">AFRODITE</div>
-    <div style="position: relative; flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
-      <div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; color: #B4566F"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#C9A44C"></path></svg>PROTOCOLO DE 16 SEMANAS</div>
-      <h1 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(52px, 7vw, 96px); line-height: 0.98; letter-spacing: -0.02em">Treinar mais não basta.<br><em style="color: #B4566F">Treine com estratégia.</em></h1>
-      <p style="font-size: 19px; color: #5A5052; max-width: 500px">Um método para mulheres que querem desenvolver glúteos, definir o corpo e evoluir na academia, com periodização estruturada e plano alimentar modelo.</p>
-      <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center">
-        <a href="#oferta" class="btn" data-checkout style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 32px; border-radius: 999px; background: #B4566F; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px">Quero começar</a>
-        <span style="font-size: 14px; color: #5A5052">Ebook + Caderno de Treino · acesso imediato</span>
-      </div>
-    </div>
-    <div style="position: relative; flex: 1 1 380px; min-width: 0; display: flex; justify-content: center">
-      <div style="position: relative; background: #F2E6E5; border-radius: 28px; padding: 40px 56px; display: flex; justify-content: center">
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="flex: none; position: absolute; top: 28px; right: 22px"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#C9A44C"></path></svg><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" style="flex: none; position: absolute; top: 64px; right: 14px; opacity: 0.6"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#B4566F"></path></svg><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" style="flex: none; position: absolute; bottom: 34px; left: 20px"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#C9A44C"></path></svg>
-        <img src="img/capa-ebook.jpg" alt="Capa do ebook Método Afrodite" style="width: 300px; max-width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; box-shadow: 0 30px 60px rgba(28,23,25,0.18)">
-      </div>
-    </div>
-  </section>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Método Afrodite, início">MÉTODO AFRODITE</a>
+    <a class="top-link" href="#oferta">R$ 47,90 · Ver oferta</a>
+  </div>
+</header>
 
-  <!-- Números -->
-  <section style="border-top: 1px solid #E6DEDA; border-bottom: 1px solid #E6DEDA">
-    <div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
-      <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Instrument Serif', serif; font-size: 56px; line-height: 1">16</span><span style="font-size: 15px; color: #5A5052">semanas de treino planejado</span></div>
-      <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Instrument Serif', serif; font-size: 56px; line-height: 1">3</span><span style="font-size: 15px; color: #5A5052">fases de periodização</span></div>
-      <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Instrument Serif', serif; font-size: 56px; line-height: 1">4</span><span style="font-size: 15px; color: #5A5052">treinos por semana + cardio leve</span></div>
-      <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Instrument Serif', serif; font-size: 56px; line-height: 1">1</span><span style="font-size: 15px; color: #5A5052">regra simples para subir a carga</span></div>
-    </div>
-  </section>
+<main id="inicio">
 
-  <!-- Método -->
-  <section style="max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; gap: 64px">
-    <h2 style="flex: 1 1 420px; min-width: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.02; letter-spacing: -0.01em">Não é uma ficha.<br>É um método.</h2>
-    <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-      <p style="font-size: 20px; color: #3A3234">Exercícios, volume, intensidade e progressão organizados semana a semana. Você sabe o que está fazendo, por que está fazendo e como evoluir.</p>
-      <p style="font-size: 17px; color: #5A5052">Tudo baseado em princípios científicos do treinamento, com orientações práticas para aplicar na academia e os erros que costumam travar a consistência.</p>
-    </div>
-  </section>
-
-  <!-- Como funciona -->
-  <section style="background: #FFFFFF; border-top: 1px solid #E6DEDA; border-bottom: 1px solid #E6DEDA">
-    <div style="max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-direction: column; gap: 56px">
-      <div style="display: flex; flex-direction: column; gap: 12px">
-        <div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; color: #B4566F"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#C9A44C"></path></svg>COMO FUNCIONA</div>
-        <h2 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.05">16 semanas, 3 fases</h2>
-      </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px">
-        <div style="border-top: 2px solid #1C1719; padding-top: 24px; display: flex; flex-direction: column; gap: 10px">
-          <span style="font-size: 14px; color: #5A5052">Semanas 1 a 6</span>
-          <h3 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Fase 1</h3>
-          <p style="font-size: 16px; color: #5A5052">Você aprende os exercícios, encontra as suas cargas e começa a progredir.</p>
+  <!-- 1. Primeira dobra -->
+  <section class="hero" aria-labelledby="titulo">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Método Afrodite · 16 semanas</span>
+        <h1 id="titulo">Construa glúteos mais desenvolvidos com <em>16 semanas de treino estratégico.</em></h1>
+        <p class="sub">Um método estruturado para mulheres que querem sair do treino sem direção e começar a evoluir com planejamento, progressão de cargas e consistência.</p>
+        <p class="comp">Conheça o Método Afrodite: um protocolo de treinamento dividido em três fases para organizar sua jornada de desenvolvimento muscular.</p>
+        <div class="cta-row">
+          <a class="btn btn-gold" data-checkout data-cta="hero" href="https://pay.kiwify.com.br/ADIAKcR">Quero conhecer o Método Afrodite <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="price-line"><strong>R$ 47,90</strong> pagamento único · acesso digital</p>
         </div>
-        <div style="border-top: 2px solid #1C1719; padding-top: 24px; display: flex; flex-direction: column; gap: 10px">
-          <span style="font-size: 14px; color: #5A5052">Semanas 7 a 12</span>
-          <h3 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Fase 2</h3>
-          <p style="font-size: 16px; color: #5A5052">Começa com uma semana de transição, para recuperar e entrar forte no novo estímulo.</p>
-        </div>
-        <div style="border-top: 2px solid #B4566F; padding-top: 24px; display: flex; flex-direction: column; gap: 10px">
-          <span style="font-size: 14px; color: #5A5052">Semanas 13 a 16</span>
-          <h3 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 32px; line-height: 1.1">Fase 3</h3>
-          <p style="font-size: 16px; color: #5A5052">Nova transição e depois faixas de repetição mais baixas, com cargas mais altas.</p>
-        </div>
+        <p class="tagline">Treinar mais não basta. Treine com estratégia.</p>
       </div>
-      <div style="display: flex; flex-direction: column; gap: 16px">
-        <span style="font-size: 14px; font-weight: 500">A sua semana</span>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px">
-          
-            <div style="background: #F2E6E5; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 2px">
-              <span style="font-size: 13px; color: #5A5052">Segunda</span>
-              <span style="font-size: 16px; font-weight: 600">Treino A</span>
-              <span style="font-size: 13px; color: #5A5052">Glúteo e posteriores</span>
-            </div>
-          
-            <div style="background: #F4F0ED; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 2px">
-              <span style="font-size: 13px; color: #5A5052">Terça</span>
-              <span style="font-size: 16px; font-weight: 600">Treino B</span>
-              <span style="font-size: 13px; color: #5A5052">Costas, ombros e abdômen</span>
-            </div>
-          
-            <div style="background: #F4F0ED; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 2px">
-              <span style="font-size: 13px; color: #5A5052">Quarta</span>
-              <span style="font-size: 16px; font-weight: 600">Cardio leve</span>
-              <span style="font-size: 13px; color: #5A5052">30–40 min de caminhada</span>
-            </div>
-          
-            <div style="background: #F2E6E5; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 2px">
-              <span style="font-size: 13px; color: #5A5052">Quinta</span>
-              <span style="font-size: 16px; font-weight: 600">Treino A2</span>
-              <span style="font-size: 13px; color: #5A5052">Glúteo e quadríceps</span>
-            </div>
-          
-            <div style="background: #F4F0ED; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 2px">
-              <span style="font-size: 13px; color: #5A5052">Sexta</span>
-              <span style="font-size: 16px; font-weight: 600">Treino B2</span>
-              <span style="font-size: 13px; color: #5A5052">Ombros, dorsais e tríceps</span>
-            </div>
-          
-            <div style="background: #FAF7F4; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 2px">
-              <span style="font-size: 13px; color: #5A5052">Sáb e dom</span>
-              <span style="font-size: 16px; font-weight: 600">Descanso</span>
-              <span style="font-size: 13px; color: #5A5052">Recuperação</span>
-            </div>
-          
-        </div>
+      <div class="hero-visual">
+        <img class="pg p1" src="img/ebook-antes-de-comecar.webp" width="335" height="596" alt="Página “Antes de começar” do ebook Método Afrodite">
+        <img class="pg p2" src="img/ebook-treino.webp" width="335" height="596" alt="Página de treino do ebook, com exercícios, séries e execução">
+        <img class="pg cover" src="img/capa-ebook.webp" width="720" height="1280" alt="Capa do ebook Método Afrodite" fetchpriority="high">
+        <span class="badge">Ebook + Caderno de Treino</span>
       </div>
     </div>
   </section>
 
-  <!-- Resultados -->
-  <section style="max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-direction: column; gap: 48px">
-    <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
-      <div style="display: flex; flex-direction: column; gap: 12px">
-        <div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; color: #B4566F"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#C9A44C"></path></svg>RESULTADOS</div>
-        <h2 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.05">Alunas do acompanhamento</h2>
-      </div>
-      <span style="font-size: 13px; color: #5A5052">Resultados do acompanhamento individual que deu origem ao método. Imagens publicadas com autorização. Resultados variam de pessoa para pessoa.</span>
-    </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
-      
-        <div style="display: flex; flex-direction: column; gap: 12px">
-          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px">
-            <div style="position: relative"><img src="img/r1-antes.jpg" alt="Antes" style="width: 100%; aspect-ratio: 1 / 2; object-fit: cover; border-radius: 14px 0 0 14px; display: block"><span style="position: absolute; left: 10px; bottom: 10px; background: rgba(255,255,255,0.92); border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600">Antes</span></div>
-            <div style="position: relative"><img src="img/r1-depois.jpg" alt="Depois" style="width: 100%; aspect-ratio: 1 / 2; object-fit: cover; border-radius: 0 14px 14px 0; display: block"><span style="position: absolute; left: 10px; bottom: 10px; background: #B4566F; color: #FFFFFF; border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600">Depois</span></div>
-          </div>
-          <span style="font-size: 14px; color: #5A5052">72 kg → 63 kg · 8 meses · treino e dieta</span>
-        </div>
-      
-        <div style="display: flex; flex-direction: column; gap: 12px">
-          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px">
-            <div style="position: relative"><img src="img/r2-antes.jpg" alt="Antes" style="width: 100%; aspect-ratio: 1 / 2; object-fit: cover; border-radius: 14px 0 0 14px; display: block"><span style="position: absolute; left: 10px; bottom: 10px; background: rgba(255,255,255,0.92); border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600">Antes</span></div>
-            <div style="position: relative"><img src="img/r2-depois.jpg" alt="Depois" style="width: 100%; aspect-ratio: 1 / 2; object-fit: cover; border-radius: 0 14px 14px 0; display: block"><span style="position: absolute; left: 10px; bottom: 10px; background: #B4566F; color: #FFFFFF; border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600">Depois</span></div>
-          </div>
-          
-        </div>
-      
-        <div style="display: flex; flex-direction: column; gap: 12px">
-          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px">
-            <div style="position: relative"><img src="img/r3-antes.jpg" alt="Antes" style="width: 100%; aspect-ratio: 1 / 2; object-fit: cover; border-radius: 14px 0 0 14px; display: block"><span style="position: absolute; left: 10px; bottom: 10px; background: rgba(255,255,255,0.92); border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600">Antes</span></div>
-            <div style="position: relative"><img src="img/r3-depois.jpg" alt="Depois" style="width: 100%; aspect-ratio: 1 / 2; object-fit: cover; border-radius: 0 14px 14px 0; display: block"><span style="position: absolute; left: 10px; bottom: 10px; background: #B4566F; color: #FFFFFF; border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 600">Depois</span></div>
-          </div>
-          
-        </div>
-      
+  <section class="trust" aria-label="Resumo do método">
+    <ul class="wrap">
+      <li><b>16 semanas</b>de treino planejado</li>
+      <li><b>3 fases</b>de periodização</li>
+      <li><b>4 treinos</b>por semana + 1 cardio leve</li>
+      <li><b>CREF</b>034358-G/PR · Educação Física UEM</li>
+    </ul>
+  </section>
+
+  <!-- 2. Identificação com o problema -->
+  <section class="section problem" aria-labelledby="t-problema">
+    <div class="wrap">
+      <span class="eyebrow">Talvez isso seja familiar</span>
+      <h2 id="t-problema">Você treina, mas sente que poderia estar <em>evoluindo muito mais?</em></h2>
+      <ul class="pain">
+        <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-dot"/></svg>Você não sabe bem como organizar os exercícios da semana.</li>
+        <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-dot"/></svg>Não tem clareza de quando e quanto aumentar a carga.</li>
+        <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-dot"/></svg>Muda de treino com frequência, sem um planejamento por trás.</li>
+        <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-dot"/></svg>Não acompanha a própria evolução de forma organizada.</li>
+        <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-dot"/></svg>Sente falta de uma metodologia estruturada para seguir.</li>
+      </ul>
+      <p class="closing">Treinar com consistência é importante. Mas ter <em>planejamento, organização e uma estratégia adequada</em> também faz diferença.</p>
     </div>
   </section>
 
-  <!-- O que você recebe -->
-  <section style="position: relative; overflow: hidden; background: #1C1719; color: #FAF7F4">
-    <div aria-hidden="true" style="position: absolute; right: -0.05em; bottom: -0.18em; font-family: 'Cinzel', serif; font-weight: 600; font-size: clamp(120px, 16vw, 240px); line-height: 1; white-space: nowrap; color: #FFFFFF; opacity: 0.035; pointer-events: none">AFRODITE</div>
-    <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; gap: 64px">
-      <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-        <div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; color: #E7A9B9"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#C9A44C"></path></svg>O QUE VOCÊ RECEBE</div>
-        <h2 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.05">Tudo para conduzir as 16 semanas</h2>
+  <!-- 3. O método -->
+  <section class="section" id="metodo" aria-labelledby="t-metodo">
+    <div class="wrap">
+      <span class="eyebrow">O método</span>
+      <h2 id="t-metodo">Conheça o Método Afrodite: <em>16 semanas de treinamento com estratégia.</em></h2>
+      <p class="lead">Não é uma ficha aleatória. O protocolo segue uma periodização linear em três fases: cada uma exige um pouco mais que a anterior, com volume, intensidade e progressão planejados do início ao fim.</p>
+
+      <div class="phases">
+        <article class="phase">
+          <span class="num" aria-hidden="true">1</span>
+          <span class="wk">Semanas 1 a 6</span>
+          <h3>Base e volume</h3>
+          <p class="goal">Objetivo: construir a base, com mais volume e repetições mais altas (12 a 15).</p>
+          <p>É a fase para aprender os exercícios, encontrar a sua carga inicial e começar a progredir semana a semana.</p>
+        </article>
+        <article class="phase">
+          <span class="num" aria-hidden="true">2</span>
+          <span class="wk">Semanas 7 a 12</span>
+          <h3>Volume e força</h3>
+          <p class="goal">Objetivo: aumentar a intensidade de forma moderada, com faixas de 8 a 15 repetições.</p>
+          <p>Começa com uma semana de transição (metade das séries e cerca de 10% menos carga) para aprender os exercícios novos e recuperar.</p>
+        </article>
+        <article class="phase last">
+          <span class="num" aria-hidden="true">3</span>
+          <span class="wk">Semanas 13 a 16</span>
+          <h3>Força e intensidade</h3>
+          <p class="goal">Objetivo: cargas mais elevadas, com repetições menores (6 a 10).</p>
+          <p>Nova semana de transição e, depois, uma progressão semana a semana: de 4 séries de 8–10 repetições até 5 séries de 6–8.</p>
+        </article>
       </div>
-      <div style="flex: 2 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); column-gap: 40px">
-        
-          <div style="border-top: 1px solid #4A4042; padding: 20px 0 24px; display: flex; gap: 16px">
-            <span style="font-size: 13px; color: #B9AEAF; padding-top: 3px; flex: none">01</span>
-            <div style="display: flex; flex-direction: column; gap: 4px">
-              <h3 style="font-size: 17px; font-weight: 600">Treinos das 16 semanas</h3>
-              <p style="font-size: 15px; color: #CFC5C6">Exercícios, séries, repetições e descanso definidos para cada fase.</p>
-            </div>
-          </div>
-        
-          <div style="border-top: 1px solid #4A4042; padding: 20px 0 24px; display: flex; gap: 16px">
-            <span style="font-size: 13px; color: #B9AEAF; padding-top: 3px; flex: none">02</span>
-            <div style="display: flex; flex-direction: column; gap: 4px">
-              <h3 style="font-size: 17px; font-weight: 600">Princípios do método</h3>
-              <p style="font-size: 15px; color: #CFC5C6">A base científica por trás de cada escolha.</p>
-            </div>
-          </div>
-        
-          <div style="border-top: 1px solid #4A4042; padding: 20px 0 24px; display: flex; gap: 16px">
-            <span style="font-size: 13px; color: #B9AEAF; padding-top: 3px; flex: none">03</span>
-            <div style="display: flex; flex-direction: column; gap: 4px">
-              <h3 style="font-size: 17px; font-weight: 600">Estratégias de progressão</h3>
-              <p style="font-size: 15px; color: #CFC5C6">Quando e quanto subir a carga.</p>
-            </div>
-          </div>
-        
-          <div style="border-top: 1px solid #4A4042; padding: 20px 0 24px; display: flex; gap: 16px">
-            <span style="font-size: 13px; color: #B9AEAF; padding-top: 3px; flex: none">04</span>
-            <div style="display: flex; flex-direction: column; gap: 4px">
-              <h3 style="font-size: 17px; font-weight: 600">Erros que travam a evolução</h3>
-              <p style="font-size: 15px; color: #CFC5C6">E como evitá-los.</p>
-            </div>
-          </div>
-        
-          <div style="border-top: 1px solid #4A4042; padding: 20px 0 24px; display: flex; gap: 16px">
-            <span style="font-size: 13px; color: #B9AEAF; padding-top: 3px; flex: none">05</span>
-            <div style="display: flex; flex-direction: column; gap: 4px">
-              <h3 style="font-size: 17px; font-weight: 600">Orientações para a academia</h3>
-              <p style="font-size: 15px; color: #CFC5C6">Como aplicar o programa no dia a dia.</p>
-            </div>
-          </div>
-        
-          <div style="border-top: 1px solid #4A4042; padding: 20px 0 24px; display: flex; gap: 16px">
-            <span style="font-size: 13px; color: #B9AEAF; padding-top: 3px; flex: none">06</span>
-            <div style="display: flex; flex-direction: column; gap: 4px">
-              <h3 style="font-size: 17px; font-weight: 600">Plano alimentar modelo</h3>
-              <p style="font-size: 15px; color: #CFC5C6">Uma referência para acompanhar o treino.</p>
-            </div>
-          </div>
-        
-          <div style="border-top: 1px solid #4A4042; padding: 20px 0 24px; display: flex; gap: 16px">
-            <span style="font-size: 13px; color: #B9AEAF; padding-top: 3px; flex: none">07</span>
-            <div style="display: flex; flex-direction: column; gap: 4px">
-              <h3 style="font-size: 17px; font-weight: 600">Caderno de Treino</h3>
-              <p style="font-size: 15px; color: #CFC5C6">Planilha que avisa quando subir a carga e mostra sua evolução.</p>
-            </div>
-          </div>
-        
-          <div style="border-top: 1px solid #4A4042; padding: 20px 0 24px; display: flex; gap: 16px">
-            <span style="font-size: 13px; color: #B9AEAF; padding-top: 3px; flex: none">08</span>
-            <div style="display: flex; flex-direction: column; gap: 4px">
-              <h3 style="font-size: 17px; font-weight: 600">Fichas para imprimir</h3>
-              <p style="font-size: 15px; color: #CFC5C6">Registro de cargas em PDF para levar à academia.</p>
-            </div>
-          </div>
-        
+
+      <div class="week">
+        <h3>A sua semana no Método Afrodite</h3>
+        <div class="days">
+          <div class="day"><small>Segunda</small><b>Treino A</b><span>Glúteo e posteriores</span></div>
+          <div class="day"><small>Terça</small><b>Treino B</b><span>Costas, ombros e abdômen</span></div>
+          <div class="day"><small>Quarta</small><b>Cardio leve</b><span>30–40 min de caminhada</span></div>
+          <div class="day"><small>Quinta</small><b>Treino A2</b><span>Glúteo e quadríceps</span></div>
+          <div class="day"><small>Sexta</small><b>Treino B2</b><span>Ombros, dorsais e tríceps</span></div>
+          <div class="day rest"><small>Sáb e dom</small><b>Descanso</b><span>Recuperação</span></div>
+        </div>
+        <p class="rule"><svg class="star" aria-hidden="true" style="color:var(--gold-d);fill:currentColor;margin-top:5px"><use href="#i-star"/></svg><span><b>A regra de progressão:</b> fez todas as séries no topo da faixa, com boa técnica, em 2 treinos seguidos? Suba a carga com o menor incremento disponível.</span></p>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-wine" data-checkout data-cta="metodo" href="https://pay.kiwify.com.br/ADIAKcR">Quero o Método Afrodite <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <p class="cta-note">R$ 47,90 · pagamento único</p>
       </div>
     </div>
   </section>
 
-  <!-- Sobre -->
-  <section style="max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; gap: 72px; align-items: center">
-    <div style="flex: 1 1 360px; min-width: 0">
-      <img src="img/vitor.jpg" alt="Vitor Angelotti" style="width: 100%; max-width: 460px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; border-radius: 24px; display: block">
-    </div>
-    <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-      <div style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; color: #B4566F"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="flex: none"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#C9A44C"></path></svg>QUEM CRIOU</div>
-      <h2 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(40px, 4.6vw, 64px); line-height: 1">Vitor Angelotti</h2>
-      <p style="font-size: 19px; color: #3A3234">Personal trainer. O Método Afrodite nasceu da metodologia que aplico com as minhas alunas, organizada num protocolo que você segue por conta própria.</p>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; border-top: 1px solid #E6DEDA; padding-top: 24px">
-        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Instrument Serif', serif; font-size: 40px; line-height: 1">10 anos</span><span style="font-size: 14px; color: #5A5052">de experiência em musculação</span></div>
-        <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Instrument Serif', serif; font-size: 40px; line-height: 1">+15 anos</span><span style="font-size: 14px; color: #5A5052">como praticante</span></div>
+  <!-- 4. O produto por dentro -->
+  <section class="section inside dark" id="materiais" aria-labelledby="t-materiais">
+    <div class="wrap">
+      <span class="eyebrow">O que você recebe</span>
+      <h2 id="t-materiais">Veja o Método Afrodite <em>por dentro.</em></h2>
+      <p class="lead">Tudo é entregue em formato digital, na área de membros, assim que o pagamento é aprovado.</p>
+
+      <div class="items">
+        <article class="item">
+          <div class="item-media">
+            <img class="m-page" src="img/capa-ebook.webp" width="720" height="1280" alt="Capa do ebook Método Afrodite" loading="lazy">
+            <img class="m-page" src="img/ebook-execucao.webp" width="335" height="596" alt="Página do ebook sobre execução da elevação de quadril, com certo e errado" loading="lazy">
+          </div>
+          <div class="item-body">
+            <span class="item-tag">Ebook em PDF</span>
+            <h3>Ebook Método Afrodite</h3>
+            <p>O guia completo: os princípios do método, os erros que travam a evolução, como evoluir dentro da planilha, alimentação estratégica e os treinos das 16 semanas, com execução de cada exercício.</p>
+            <p class="use"><b>Para que serve:</b> entender o que fazer, por que fazer e como conduzir cada fase.</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-media">
+            <img class="m-sheet" src="img/caderno-registro.webp" width="900" height="480" alt="Tabela do Caderno de Treino para registrar carga e repetições por semana" loading="lazy">
+          </div>
+          <div class="item-body">
+            <span class="item-tag">Planilha · Excel ou Google Planilhas</span>
+            <h3>Caderno de Treino</h3>
+            <p>A planilha de progressão de cargas: um registro por treino, semana a semana. Ela indica a próxima ação, como “▲ SUBA A CARGA”, e abre no celular pelo Google Planilhas.</p>
+            <p class="use"><b>Para que serve:</b> anotar cargas e repetições e saber quando progredir.</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-media">
+            <img class="m-sheet" src="img/caderno-semana.webp" width="760" height="652" alt="Página do Caderno de Treino com a semana de treinos, descanso entre séries e exemplo de preenchimento" loading="lazy">
+          </div>
+          <div class="item-body">
+            <span class="item-tag">Guia de uso</span>
+            <h3>Como usar e a sua semana</h3>
+            <p>Instruções de preenchimento, a regra de progressão, como escolher a carga na semana 1, descanso entre séries e as semanas de transição.</p>
+            <p class="use"><b>Para que serve:</b> começar sem dúvidas desde o primeiro treino.</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <div class="item-media" aria-hidden="true">
+            <div class="doc-icon"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="item-body">
+            <span class="item-tag">PDF para imprimir</span>
+            <h3>Fichas de registro</h3>
+            <p>Para quem prefere anotar no papel: fichas por treino e por fase, com espaço para a carga e as repetições de cada semana.</p>
+            <p class="use"><b>Para que serve:</b> levar à academia e registrar sem usar o celular.</p>
+          </div>
+        </article>
       </div>
-      <p style="font-size: 15px; color: #5A5052">Formado em Educação Física pela Universidade Estadual de Maringá (UEM) · CREF 034358-G/PR</p>
+      <p class="img-note">Imagens reais do ebook e do Caderno de Treino.</p>
+
+      <div class="cta-row">
+        <a class="btn btn-gold" data-checkout data-cta="materiais" href="https://pay.kiwify.com.br/ADIAKcR">Quero receber os materiais <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <p class="cta-note">R$ 47,90 · acesso digital imediato após a aprovação</p>
+      </div>
     </div>
   </section>
 
-  <!-- Oferta -->
-  <section id="oferta" style="background: #F2E6E5; padding: 120px 32px">
-    <div style="max-width: 560px; margin: 0 auto; background: #FFFFFF; border-radius: 28px; padding: 56px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-      <svg aria-hidden="true" width="100%" height="12" style="display: block; opacity: 0.9"><defs><pattern id="gk2" width="28" height="12" patternUnits="userSpaceOnUse"><path d="M0 11 H28 M3 11 V1 H21 V7 H9 V5 H15" fill="none" stroke="#C9A44C" stroke-width="1.5"></path></pattern></defs><rect width="100%" height="12" fill="url(#gk2)"></rect></svg>
-      <div style="display: flex; flex-direction: column; gap: 8px">
-        <div style="font-family: 'Cinzel', serif; font-weight: 600; font-size: 15px; letter-spacing: 0.24em">MÉTODO AFRODITE</div>
-        <div style="display: flex; align-items: baseline; gap: 12px">
-          <span style="font-family: 'Instrument Serif', serif; font-size: 80px; line-height: 1">R$ 47,90</span>
-          <span style="font-size: 14px; color: #5A5052">pagamento único</span>
+  <!-- 5. Resultados -->
+  <section class="section results" aria-labelledby="t-resultados">
+    <div class="wrap">
+      <span class="eyebrow">Prova social</span>
+      <h2 id="t-resultados">Resultados reais de quem colocou <em>a estratégia em prática.</em></h2>
+      <p class="lead">Alunas do acompanhamento individual com Vitor Angelotti, que deu origem ao Método Afrodite.</p>
+      <div class="pairs">
+        <div class="pair"><figure>
+          <div class="ph"><img src="img/r1-antes.webp" width="400" height="800" alt="Aluna de perfil, antes do acompanhamento" loading="lazy"><span class="lbl">Antes</span></div>
+          <div class="ph"><img src="img/r1-depois.webp" width="400" height="800" alt="A mesma aluna de perfil, depois de 8 meses" loading="lazy"><span class="lbl">Depois</span></div>
+          <figcaption><b>72 kg → 63 kg em 8 meses</b><br>Treino e dieta no acompanhamento individual.</figcaption>
+        </figure></div>
+        <div class="pair"><figure>
+          <div class="ph"><img src="img/r2-antes.webp" width="400" height="800" alt="Aluna de frente, antes do acompanhamento" loading="lazy"><span class="lbl">Antes</span></div>
+          <div class="ph"><img src="img/r2-depois.webp" width="400" height="800" alt="A mesma aluna de frente, depois do acompanhamento" loading="lazy"><span class="lbl">Depois</span></div>
+          <figcaption>Acompanhamento individual.</figcaption>
+        </figure></div>
+        <div class="pair"><figure>
+          <div class="ph"><img src="img/r3-antes.webp" width="400" height="800" alt="Aluna de frente, antes do acompanhamento" loading="lazy"><span class="lbl">Antes</span></div>
+          <div class="ph"><img src="img/r3-depois.webp" width="400" height="800" alt="A mesma aluna de frente, depois do acompanhamento" loading="lazy"><span class="lbl">Depois</span></div>
+          <figcaption>Acompanhamento individual.</figcaption>
+        </figure></div>
+      </div>
+      <p class="disclaimer">Imagens publicadas com autorização das alunas. São resultados de acompanhamento individual, que incluiu treino e orientação. Os resultados variam de pessoa para pessoa e dependem de execução, consistência, alimentação, sono e fatores individuais; não há garantia de resultado.</p>
+      <div class="cta-row">
+        <a class="btn btn-wine" data-checkout data-cta="resultados" href="https://pay.kiwify.com.br/ADIAKcR">Quero começar o meu método <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Autoridade -->
+  <section class="section" aria-labelledby="t-autor">
+    <div class="wrap auth-grid">
+      <div class="auth-photo">
+        <img src="img/vitor.webp" width="720" height="900" alt="Vitor Angelotti, personal trainer e criador do Método Afrodite" loading="lazy">
+      </div>
+      <div class="auth-text">
+        <span class="eyebrow">Quem criou</span>
+        <h2 id="t-autor">Vitor Angelotti</h2>
+        <p class="first">Por trás do Método Afrodite existe experiência, estudo e prática profissional.</p>
+        <p>Depois de anos estudando e aplicando estratégias de treinamento, organizei os princípios utilizados na prática em um protocolo de 16 semanas.</p>
+        <p>O objetivo é oferecer um planejamento estruturado para mulheres que desejam treinar com mais clareza, organização e estratégia.</p>
+        <div class="creds">
+          <div class="cred"><b>UEM</b><span>Formado em Educação Física pela Universidade Estadual de Maringá</span></div>
+          <div class="cred"><b>CREF</b><span>034358-G/PR</span></div>
+          <div class="cred"><b>10 anos</b><span>de experiência em musculação</span></div>
+          <div class="cred"><b>+15 anos</b><span>como praticante</span></div>
         </div>
       </div>
-      <div style="display: flex; flex-direction: column">
-        
-          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; border-top: 1px solid #EEE7E4">
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4566F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 4px"><path d="M20 6 9 17l-5-5"></path></svg>
-            <span style="font-size: 16px">Ebook Método Afrodite — 16 semanas</span>
-          </div>
-        
-          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; border-top: 1px solid #EEE7E4">
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4566F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 4px"><path d="M20 6 9 17l-5-5"></path></svg>
-            <span style="font-size: 16px">Caderno de Treino: planilha de progressão</span>
-          </div>
-        
-          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; border-top: 1px solid #EEE7E4">
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4566F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 4px"><path d="M20 6 9 17l-5-5"></path></svg>
-            <span style="font-size: 16px">Fichas de registro de cargas em PDF</span>
-          </div>
-        
-          <div style="display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; border-top: 1px solid #EEE7E4">
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B4566F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 4px"><path d="M20 6 9 17l-5-5"></path></svg>
-            <span style="font-size: 16px">Plano alimentar modelo</span>
-          </div>
-        
+    </div>
+  </section>
+
+  <!-- 7. Para quem é -->
+  <section class="section forwho" aria-labelledby="t-paraquem">
+    <div class="wrap">
+      <span class="eyebrow">Para quem é</span>
+      <h2 id="t-paraquem">O Método Afrodite foi pensado para <em>mulheres que…</em></h2>
+      <div class="fw-grid">
+        <ul class="fw-list">
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg>Querem desenvolver os glúteos por meio de treinamento estruturado.</li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg>Desejam organizar melhor os seus treinos.</li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg>Querem acompanhar a progressão de cargas.</li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg>Sentem falta de planejamento.</li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg>Desejam ter uma metodologia para seguir durante 16 semanas.</li>
+        </ul>
+        <aside class="req" aria-labelledby="t-req">
+          <h3 id="t-req">Antes de começar, confira</h3>
+          <ul>
+            <li><b>Nível:</b> pensado especialmente para mulheres que já treinam musculação (intermediárias e avançadas).</li>
+            <li><b>Rotina:</b> 4 treinos por semana, de 60 a 75 minutos, mais 1 dia de cardio leve.</li>
+            <li><b>Local:</b> academia com máquinas, polias, barras e halteres.</li>
+            <li><b>Formato:</b> protocolo para seguir por conta própria, sem acompanhamento individual.</li>
+          </ul>
+        </aside>
       </div>
-      <a href="#oferta" class="btn" data-checkout style="display: flex; align-items: center; justify-content: center; min-height: 60px; border-radius: 999px; background: #B4566F; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px">Quero começar agora</a>
-      <span style="font-size: 13px; color: #5A5052; text-align: center">Acesso pela área de membros, liberado após a confirmação do pagamento</span>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section style="max-width: 1200px; margin: 0 auto; padding: 120px 32px; display: flex; flex-wrap: wrap; gap: 64px">
-    <h2 style="flex: 1 1 320px; min-width: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(36px, 4vw, 56px); line-height: 1.05">Perguntas frequentes</h2>
-    <div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column">
-      
-        <div style="padding: 24px 0; border-top: 1px solid #E6DEDA; display: flex; flex-direction: column; gap: 8px">
-          <h3 style="font-size: 18px; font-weight: 600">Em que formato recebo?</h3>
-          <p style="font-size: 16px; color: #5A5052">Você recebe acesso a uma área de membros com o ebook em PDF, o Caderno de Treino em planilha (abre no Excel ou no Google Planilhas, inclusive no celular) e as fichas de registro em PDF para imprimir.</p>
-        </div>
-      
-        <div style="padding: 24px 0; border-top: 1px solid #E6DEDA; display: flex; flex-direction: column; gap: 8px">
-          <h3 style="font-size: 18px; font-weight: 600">Quanto tempo dura?</h3>
-          <p style="font-size: 16px; color: #5A5052">16 semanas, divididas em 3 fases, com 4 treinos e 1 cardio leve por semana.</p>
-        </div>
-      
-        <div style="padding: 24px 0; border-top: 1px solid #E6DEDA; display: flex; flex-direction: column; gap: 8px">
-          <h3 style="font-size: 18px; font-weight: 600">Preciso treinar em academia?</h3>
-          <p style="font-size: 16px; color: #5A5052">Sim. O método foi desenvolvido para a academia e traz orientações práticas para aplicar o programa.</p>
-        </div>
-      
-        <div style="padding: 24px 0; border-top: 1px solid #E6DEDA; display: flex; flex-direction: column; gap: 8px">
-          <h3 style="font-size: 18px; font-weight: 600">O plano alimentar é individualizado?</h3>
-          <p style="font-size: 16px; color: #5A5052">Não. É um plano alimentar modelo, uma referência. Para ajustes às suas necessidades, procure um(a) nutricionista.</p>
-        </div>
-      
-        <div style="padding: 24px 0; border-top: 1px solid #E6DEDA; display: flex; flex-direction: column; gap: 8px">
-          <h3 style="font-size: 18px; font-weight: 600">Serve para quem está começando?</h3>
-          <p style="font-size: 16px; color: #5A5052">[Responda conforme o nível de treino indicado no ebook.]</p>
-        </div>
-      
+  <!-- 8. Objeções -->
+  <section class="section" aria-labelledby="t-faq">
+    <div class="wrap">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2 id="t-faq">Antes de começar, talvez você esteja <em>se perguntando…</em></h2>
+      <div class="faq-list">
+        <details><summary>O método serve para quem está começando?</summary><div class="ans">O Método Afrodite foi pensado especialmente para mulheres que já treinam musculação, em nível intermediário ou avançado. Se você nunca treinou, o ideal é aprender a execução dos exercícios com orientação profissional antes de seguir o protocolo.</div></details>
+        <details><summary>Quantos dias por semana preciso treinar?</summary><div class="ans">São 4 treinos por semana, de 60 a 75 minutos cada, mais 1 dia de cardio leve (30 a 40 minutos de caminhada). Os outros dias são de descanso.</div></details>
+        <details><summary>Preciso treinar em academia?</summary><div class="ans">Sim. Você vai precisar de uma academia com máquinas, polias, barras e halteres.</div></details>
+        <details><summary>Como funciona a progressão de cargas?</summary><div class="ans">Na semana 1 você descobre a sua carga inicial, com uma orientação passo a passo. Depois, a regra é simples: fez todas as séries no topo da faixa de repetições, com boa técnica, em 2 treinos seguidos? Suba a carga no próximo treino, com o menor incremento disponível. O Caderno de Treino ajuda a registrar e acompanhar isso.</div></details>
+        <details><summary>Como recebo o material depois da compra?</summary><div class="ans">Depois que o pagamento é aprovado, você recebe por e-mail o acesso à área de membros, onde estão o ebook, o Caderno de Treino e as fichas para imprimir. No Pix e no cartão a liberação acontece após a aprovação; no boleto, após a compensação.</div></details>
+        <details><summary>O acesso é digital?</summary><div class="ans">Sim, todo o material é digital. Nenhum produto físico é enviado. Você pode usar no celular, no tablet ou no computador.</div></details>
+        <details><summary>Preciso comprar outros materiais?</summary><div class="ans">Não. Para abrir o Caderno de Treino basta o Google Planilhas, que é gratuito, ou o Excel. O que você precisa, além do material, é de acesso a uma academia.</div></details>
+        <details><summary>O método inclui acompanhamento individual?</summary><div class="ans">Não. O Método Afrodite é um protocolo para você seguir por conta própria. O acompanhamento individual é um serviço à parte e não está incluído nesta compra.</div></details>
+        <details><summary>O treinamento garante resultados?</summary><div class="ans">Não. Nenhum treino pode garantir resultado. A sua evolução depende da execução, da consistência, da alimentação, do sono e de fatores individuais. O método oferece a estrutura; a constância é sua.</div></details>
+        <details><summary>E se eu me arrepender da compra?</summary><div class="ans">Você pode pedir o reembolso em até 7 dias após a compra, conforme o Código de Defesa do Consumidor. A compra é processada pela Kiwify, e o pedido pode ser feito pelo próprio sistema de reembolso da plataforma.</div></details>
+      </div>
     </div>
   </section>
 
-  <!-- CTA final -->
-  <section>
-    <div style="max-width: 1200px; margin: 0 auto; padding: 120px 32px 96px; display: flex; flex-direction: column; gap: 32px; align-items: center; text-align: center">
-      <div style="display: flex; align-items: center; gap: 16px; width: 100%; max-width: 360px"><div style="flex: 1; height: 1px; background: #C9A44C"></div><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="flex: none"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#B4566F"></path></svg><div style="flex: 1; height: 1px; background: #C9A44C"></div></div>
-      <h2 style="font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(44px, 6vw, 80px); line-height: 1">Treine com <em style="color: #B4566F">estratégia.</em></h2>
-      <a href="#oferta" class="btn" data-checkout style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 36px; border-radius: 999px; background: #1C1719; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px">Começar o Método Afrodite</a>
+  <!-- 9. Oferta final -->
+  <section class="section offer center" id="oferta" aria-labelledby="t-oferta">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--gold)">Oferta</span>
+      <h2 id="t-oferta">Comece a organizar seus treinos com o <em style="color:var(--gold)">Método Afrodite.</em></h2>
+      <p class="lead" style="margin-left:auto;margin-right:auto;color:var(--on-dark-2)">Tenha em mãos um planejamento estruturado de 16 semanas para acompanhar seus treinamentos com mais estratégia.</p>
+
+      <div class="offer-card" style="text-align:left">
+        <p class="brandline">MÉTODO AFRODITE</p>
+        <ul class="offer-list">
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg><span>Ebook Método Afrodite <small>Protocolo completo de 16 semanas em 3 fases, com execução dos exercícios</small></span></li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg><span>Caderno de Treino <small>Planilha de progressão de cargas, no Excel ou Google Planilhas</small></span></li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg><span>Fichas de registro em PDF <small>Para imprimir e levar à academia</small></span></li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg><span>Guia de alimentação estratégica <small>Capítulo do ebook com princípios práticos (não é dieta nem cardápio)</small></span></li>
+        </ul>
+        <div class="price">
+          <small>INVESTIMENTO ÚNICO</small>
+          <b>R$ 47,90</b>
+          <span>no Pix, boleto ou cartão · ou em até 11x no cartão (com acréscimo)</span>
+        </div>
+        <a class="btn btn-wine" data-checkout data-cta="oferta" href="https://pay.kiwify.com.br/ADIAKcR">Quero meu Método Afrodite <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <ul class="assure">
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-lock"/></svg>Pagamento seguro, processado pela Kiwify.</li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg>Acesso digital pela área de membros, enviado por e-mail após a aprovação do pagamento.</li>
+          <li><svg aria-hidden="true" style="color:var(--bordo)"><use href="#i-check"/></svg>Garantia de 7 dias: pode pedir o reembolso em até 7 dias após a compra.</li>
+        </ul>
+      </div>
     </div>
-    <svg aria-hidden="true" width="100%" height="14" style="display: block; opacity: 0.75"><defs><pattern id="gk3" width="28" height="14" patternUnits="userSpaceOnUse"><path d="M0 13 H28 M3 13 V1 H21 V9 H9 V5 H15" fill="none" stroke="#C9A44C" stroke-width="1.5"></path></pattern></defs><rect width="100%" height="14" fill="url(#gk3)"></rect></svg>
-    <footer style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 40px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; color: #5A5052">
-      <span>© 2026 Vitor Angelotti · Método Afrodite</span>
-      <span style="max-width: 600px">Este material não substitui o acompanhamento individual de profissionais de educação física e nutrição.</span>
-    </footer>
   </section>
 
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-brand">MÉTODO AFRODITE</p>
+    <div class="f-grid">
+      <p>Produto digital: protocolo de treinamento de 16 semanas.<br>Responsável: Vitor Xavier Angelotti · Educação Física (UEM) · CREF 034358-G/PR.<br>Pagamento e entrega processados pela Kiwify. Dúvidas sobre o acesso: use o contato do produtor no e-mail de confirmação da compra.</p>
+      <nav aria-label="Links legais"><a href="privacidade.html">Política de Privacidade</a><a href="termos.html">Termos de Uso</a></nav>
+      <p class="legal">Os resultados variam conforme fatores individuais, como execução, consistência, alimentação, sono e histórico de cada pessoa. Este material tem caráter educativo e não substitui avaliação e orientação profissional individualizada. Em caso de dor, lesão ou condição de saúde, procure um profissional antes de treinar.<br>© 2026 Vitor Angelotti · Método Afrodite.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <p class="sp">Método Afrodite<b>R$ 47,90</b></p>
+  <a class="btn btn-gold" data-checkout data-cta="barra-fixa" href="https://pay.kiwify.com.br/ADIAKcR" tabindex="-1">Quero o método</a>
 </div>
 
 <script>
   (function () {
-    if (!LINK_DE_PAGAMENTO || LINK_DE_PAGAMENTO.indexOf('http') !== 0) return;
-    document.querySelectorAll('[data-checkout]').forEach(function (a) {
-      a.href = LINK_DE_PAGAMENTO; a.target = '_blank'; a.rel = 'noopener';
-    });
+    // Leva os parâmetros da URL (utm_*, src, sck, fbclid…) para o checkout da Kiwify
+    var base = window.AFRODITE.CHECKOUT_URL;
+    var incoming = new URLSearchParams(window.location.search);
+    function checkoutUrl() {
+      var u = new URL(base);
+      incoming.forEach(function (v, k) { if (!u.searchParams.has(k)) u.searchParams.set(k, v); });
+      return u.toString();
+    }
+    var url = checkoutUrl();
+    document.querySelectorAll('[data-checkout]').forEach(function (a) { a.href = url; });
+
+    // Barra fixa no celular: aparece depois da primeira dobra e some na oferta
+    var sticky = document.getElementById('sticky');
+    var hero = document.querySelector('.hero');
+    var offer = document.getElementById('oferta');
+    if ('IntersectionObserver' in window && sticky) {
+      var heroOut = false, offerIn = false;
+      var update = function () {
+        var on = heroOut && !offerIn;
+        sticky.classList.toggle('on', on);
+        sticky.setAttribute('aria-hidden', on ? 'false' : 'true');
+        sticky.querySelector('a').tabIndex = on ? 0 : -1;
+      };
+      new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; update(); }).observe(hero);
+      new IntersectionObserver(function (e) { offerIn = e[0].isIntersecting; update(); }, { threshold: 0.15 }).observe(offer);
+    }
   })();
 </script>
 </body>
