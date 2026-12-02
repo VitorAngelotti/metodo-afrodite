@@ -22,7 +22,7 @@
 <link rel="icon" href="img/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 
-<link rel="preload" as="image" href="img/capa-ebook.webp" type="image/webp">
+<link rel="preload" as="image" href="img/pg-capa.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -118,11 +118,22 @@
   .price-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;font-size:14.5px;color:var(--on-dark-2)}
   .price-line strong{font-size:20px;color:var(--on-dark);font-weight:700}
   .tagline{margin-top:30px;padding-top:20px;border-top:1px solid rgba(214,178,113,.25);font-family:var(--serif);font-style:italic;font-size:22px;color:var(--rose)}
-  .hero-visual{position:relative;max-width:420px;margin:0 auto;width:100%;aspect-ratio:1/1.12}
-  .hero-visual .pg{position:absolute;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
-  .hero-visual .cover{width:56%;left:22%;top:0;z-index:3}
-  .hero-visual .p1{width:40%;left:0;top:14%;transform:rotate(-7deg);z-index:2;opacity:.92}
-  .hero-visual .p2{width:40%;right:0;top:14%;transform:rotate(7deg);z-index:2;opacity:.92}
+  .phone{position:relative;background:#0B0607;border-radius:30px;padding:7px;box-shadow:0 28px 60px rgba(0,0,0,.45), inset 0 0 0 1px rgba(255,255,255,.08)}
+  .phone::before{content:"";position:absolute;top:13px;left:50%;transform:translateX(-50%);width:28%;height:12px;border-radius:999px;background:#0B0607;z-index:2}
+  .phone img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;display:block;background:#F3E7E6}
+  .hero-visual{position:relative;max-width:440px;margin:0 auto;width:100%;aspect-ratio:1/1.08}
+  .hero-visual .phone{position:absolute}
+  .hero-visual .ph-main{width:52%;left:24%;top:0;z-index:3}
+  .hero-visual .ph-l{width:40%;left:0;top:13%;transform:rotate(-8deg);z-index:2}
+  .hero-visual .ph-r{width:40%;right:0;top:13%;transform:rotate(8deg);z-index:2}
+  .hero-visual .ph-l img,.hero-visual .ph-r img{filter:brightness(.92)}
+  .gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 22px 18px;margin:36px -22px 0;scrollbar-width:thin}
+  .gallery figure{flex:0 0 62%;max-width:240px;scroll-snap-align:center;display:flex;flex-direction:column;gap:12px}
+  .gallery figcaption{font-size:14px;line-height:1.4;color:var(--on-dark-2)}
+  .gallery figcaption b{display:block;color:var(--on-dark);font-size:15px}
+  .phase-cover{margin:-28px -24px 6px;height:150px;overflow:hidden;border-radius:var(--r) var(--r) 0 0}
+  .phase-cover img{width:100%;height:100%;object-fit:cover;object-position:center 36%}
+  .phase.last .phase-cover{opacity:.95}
   .hero-visual .badge{position:absolute;z-index:4;left:50%;bottom:0;transform:translateX(-50%);background:rgba(20,12,14,.85);border:1px solid rgba(214,178,113,.5);backdrop-filter:blur(6px);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:600;letter-spacing:.06em;white-space:nowrap;color:var(--on-dark)}
 
   /* Faixa de confiança */
@@ -146,7 +157,7 @@
   .phase h3{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.1}
   .phase .goal{font-size:15.5px;font-weight:600;color:var(--text)}
   .phase p{font-size:15.5px;color:var(--muted)}
-  .phase .num{position:absolute;right:20px;top:14px;font-family:var(--serif);font-size:64px;line-height:1;color:var(--nude)}
+  .phase .num{position:absolute;right:20px;top:160px;font-family:var(--serif);font-size:64px;line-height:1;color:var(--nude)}
   .phase.last{background:var(--wine);color:var(--on-dark);border-color:var(--wine)}
   .phase.last .wk{color:var(--gold)} .phase.last .goal{color:var(--on-dark)} .phase.last p{color:var(--on-dark-2)} .phase.last .num{color:rgba(255,255,255,.1)}
   .week{margin-top:30px;background:#fff;border:1px solid #EEE2D8;border-radius:var(--r);padding:22px 20px}
@@ -162,7 +173,11 @@
   .inside{background:var(--ink);color:var(--on-dark)}
   .items{display:grid;gap:22px;margin-top:44px}
   .item{background:var(--ink-2);border:1px solid rgba(214,178,113,.16);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-  .item-media{background:linear-gradient(160deg,#2A161B,#1A0E11);padding:26px 22px 0;display:flex;justify-content:center;align-items:flex-end;gap:12px;height:290px;overflow:hidden}
+  .item-media{background:linear-gradient(160deg,#2A161B,#1A0E11);padding:26px 22px 0;display:flex;justify-content:center;align-items:flex-start;gap:14px;height:300px;overflow:hidden}
+  .item-media .phone{width:38%;max-width:160px;border-radius:24px 24px 0 0;padding-bottom:0}
+  .item-media .phone img{border-radius:18px 18px 0 0}
+  .item.textonly{justify-content:center;background:var(--wine);border-color:var(--wine)}
+  .item.textonly .item-body{padding:30px 24px}
   .item-media img{border-radius:8px 8px 0 0;box-shadow:0 18px 40px rgba(0,0,0,.45)}
   .item-media .m-page{width:40%;max-width:170px}
   .item-media .m-sheet{width:92%;max-width:520px;max-height:264px;object-fit:cover;object-position:top;border-radius:8px 8px 0 0}
@@ -268,6 +283,8 @@
     .days{grid-template-columns:repeat(6,minmax(0,1fr))}
     .items{grid-template-columns:repeat(2,minmax(0,1fr))}
     .pairs{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible;margin:40px 0 0;padding:0}
+    .gallery figure{max-width:none}
     .cta-row{flex-direction:row;align-items:center;gap:20px}
     .center .cta-row{justify-content:center}
     .offer-card{padding:44px 40px 34px}
@@ -318,9 +335,9 @@
         <p class="tagline">Treinar mais não basta. Treine com estratégia.</p>
       </div>
       <div class="hero-visual">
-        <img class="pg p1" src="img/ebook-antes-de-comecar.webp" width="335" height="596" alt="Página “Antes de começar” do ebook Método Afrodite">
-        <img class="pg p2" src="img/ebook-treino.webp" width="335" height="596" alt="Página de treino do ebook, com exercícios, séries e execução">
-        <img class="pg cover" src="img/capa-ebook.webp" width="720" height="1280" alt="Capa do ebook Método Afrodite" fetchpriority="high">
+        <div class="phone ph-l"><img src="img/pg-sumario.webp" width="540" height="960" alt="Sumário do ebook Método Afrodite"></div>
+        <div class="phone ph-r"><img src="img/pg-treino.webp" width="540" height="960" alt="Página de treino do ebook, com exercícios, séries, intervalo e execução"></div>
+        <div class="phone ph-main"><img src="img/pg-capa.webp" width="540" height="960" alt="Capa do ebook Método Afrodite aberta no celular" fetchpriority="high"></div>
         <span class="badge">Ebook + Caderno de Treino</span>
       </div>
     </div>
@@ -360,6 +377,7 @@
 
       <div class="phases">
         <article class="phase">
+          <div class="phase-cover"><img src="img/pg-fase1.webp" width="540" height="960" alt="" loading="lazy"></div>
           <span class="num" aria-hidden="true">1</span>
           <span class="wk">Semanas 1 a 6</span>
           <h3>Base e volume</h3>
@@ -367,6 +385,7 @@
           <p>É a fase para aprender os exercícios, encontrar a sua carga inicial e começar a progredir semana a semana.</p>
         </article>
         <article class="phase">
+          <div class="phase-cover"><img src="img/pg-fase2.webp" width="540" height="960" alt="" loading="lazy"></div>
           <span class="num" aria-hidden="true">2</span>
           <span class="wk">Semanas 7 a 12</span>
           <h3>Volume e força</h3>
@@ -374,6 +393,7 @@
           <p>Começa com uma semana de transição (metade das séries e cerca de 10% menos carga) para aprender os exercícios novos e recuperar.</p>
         </article>
         <article class="phase last">
+          <div class="phase-cover"><img src="img/pg-fase3.webp" width="540" height="960" alt="" loading="lazy"></div>
           <span class="num" aria-hidden="true">3</span>
           <span class="wk">Semanas 13 a 16</span>
           <h3>Força e intensidade</h3>
@@ -407,18 +427,27 @@
     <div class="wrap">
       <span class="eyebrow">O que você recebe</span>
       <h2 id="t-materiais">Veja o Método Afrodite <em>por dentro.</em></h2>
-      <p class="lead">Tudo é entregue em formato digital, na área de membros, assim que o pagamento é aprovado.</p>
+      <p class="lead">Tudo é entregue em formato digital, na área de membros, assim que o pagamento é aprovado. O ebook foi feito no formato do celular, para você consultar durante o treino.</p>
+
+      <div class="gallery" role="list" aria-label="Páginas do ebook">
+        <figure role="listitem"><div class="phone"><img src="img/pg-sumario.webp" width="540" height="960" alt="Sumário do ebook com os 8 capítulos" loading="lazy"></div><figcaption><b>Sumário</b>8 capítulos, do porquê à prática</figcaption></figure>
+        <figure role="listitem"><div class="phone"><img src="img/pg-antes.webp" width="540" height="960" alt="Página Antes de começar, com 8 passos" loading="lazy"></div><figcaption><b>Antes de começar</b>Os 8 passos para o primeiro treino</figcaption></figure>
+        <figure role="listitem"><div class="phone"><img src="img/pg-execucao.webp" width="540" height="960" alt="Página sobre erros de execução, com exemplo certo e errado da elevação de quadril" loading="lazy"></div><figcaption><b>Execução</b>O que trava seus resultados</figcaption></figure>
+        <figure role="listitem"><div class="phone"><img src="img/pg-carga.webp" width="540" height="960" alt="Página sobre como evoluir dentro da planilha" loading="lazy"></div><figcaption><b>Progressão</b>Quando e quanto subir a carga</figcaption></figure>
+        <figure role="listitem"><div class="phone"><img src="img/pg-alimentacao.webp" width="540" height="960" alt="Página do capítulo de alimentação estratégica" loading="lazy"></div><figcaption><b>Alimentação</b>Princípios práticos para o treino</figcaption></figure>
+        <figure role="listitem"><div class="phone"><img src="img/pg-treino.webp" width="540" height="960" alt="Tabela de treino com exercícios, séries, intervalo e execução" loading="lazy"></div><figcaption><b>Treinos</b>Cada exercício com foto e execução</figcaption></figure>
+      </div>
 
       <div class="items">
         <article class="item">
           <div class="item-media">
-            <img class="m-page" src="img/capa-ebook.webp" width="720" height="1280" alt="Capa do ebook Método Afrodite" loading="lazy">
-            <img class="m-page" src="img/ebook-execucao.webp" width="335" height="596" alt="Página do ebook sobre execução da elevação de quadril, com certo e errado" loading="lazy">
+            <div class="phone"><img src="img/pg-capa.webp" width="540" height="960" alt="Capa do ebook Método Afrodite" loading="lazy"></div>
+            <div class="phone"><img src="img/pg-fase1.webp" width="540" height="960" alt="Abertura da fase Semanas 1 a 6 no ebook" loading="lazy"></div>
           </div>
           <div class="item-body">
             <span class="item-tag">Ebook em PDF</span>
             <h3>Ebook Método Afrodite</h3>
-            <p>O guia completo: os princípios do método, os erros que travam a evolução, como evoluir dentro da planilha, alimentação estratégica e os treinos das 16 semanas, com execução de cada exercício.</p>
+            <p>40 páginas no formato do celular: os princípios do método, os erros que travam a evolução, como evoluir dentro da planilha, alimentação estratégica e os treinos das 16 semanas, com foto e execução de cada exercício.</p>
             <p class="use"><b>Para que serve:</b> entender o que fazer, por que fazer e como conduzir cada fase.</p>
           </div>
         </article>
@@ -447,10 +476,7 @@
           </div>
         </article>
 
-        <article class="item">
-          <div class="item-media" aria-hidden="true">
-            <div class="doc-icon"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          </div>
+        <article class="item textonly">
           <div class="item-body">
             <span class="item-tag">PDF para imprimir</span>
             <h3>Fichas de registro</h3>
@@ -459,7 +485,7 @@
           </div>
         </article>
       </div>
-      <p class="img-note">Imagens reais do ebook e do Caderno de Treino.</p>
+      <p class="img-note">Imagens reais das páginas do ebook e do Caderno de Treino.</p>
 
       <div class="cta-row">
         <a class="btn btn-gold" data-checkout data-cta="materiais" href="https://pay.kiwify.com.br/ADIAKcR">Quero receber os materiais <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
